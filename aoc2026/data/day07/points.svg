@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="2573" height="7724" viewBox="0 0 2573 7724" role="img" aria-labelledby="title desc">
+<title id="title">Day 7 absolute coordinate locations</title><desc id="desc">128 points from “is at” instructions; hover points for names and exact coordinates. Axes use equal coordinate scale.</desc>
+<style>text{font-family:system-ui,sans-serif}.grid{stroke:#dbe2ea;stroke-width:2}.tick{font-size:22px;fill:#334155}.label{font-size:19px;fill:#111827}.point{fill:#dc2626;stroke:white;stroke-width:3}.axis{stroke:#334155;stroke-width:3}.heading{font-size:30px;font-weight:600;fill:#111827}</style>
+<rect width="100%" height="100%" fill="white"/><text x="140" y="55" class="heading">Day 7: explicit “is at” locations (128 points)</text>
+<line x1="203" y1="140" x2="203" y2="7584" class="grid"/><text x="203" y="7612" class="tick" text-anchor="middle">11000</text>
+<line x1="703" y1="140" x2="703" y2="7584" class="grid"/><text x="703" y="7612" class="tick" text-anchor="middle">11500</text>
+<line x1="1203" y1="140" x2="1203" y2="7584" class="grid"/><text x="1203" y="7612" class="tick" text-anchor="middle">12000</text>
+<line x1="1703" y1="140" x2="1703" y2="7584" class="grid"/><text x="1703" y="7612" class="tick" text-anchor="middle">12500</text>
+<line x1="2203" y1="140" x2="2203" y2="7584" class="grid"/><text x="2203" y="7612" class="tick" text-anchor="middle">13000</text>
+<line x1="140" y1="7363" x2="2433" y2="7363" class="grid"/><text x="128" y="7368" class="tick" text-anchor="end">10000</text>
+<line x1="140" y1="6363" x2="2433" y2="6363" class="grid"/><text x="128" y="6368" class="tick" text-anchor="end">11000</text>
+<line x1="140" y1="5363" x2="2433" y2="5363" class="grid"/><text x="128" y="5368" class="tick" text-anchor="end">12000</text>
+<line x1="140" y1="4363" x2="2433" y2="4363" class="grid"/><text x="128" y="4368" class="tick" text-anchor="end">13000</text>
+<line x1="140" y1="3363" x2="2433" y2="3363" class="grid"/><text x="128" y="3368" class="tick" text-anchor="end">14000</text>
+<line x1="140" y1="2363" x2="2433" y2="2363" class="grid"/><text x="128" y="2368" class="tick" text-anchor="end">15000</text>
+<line x1="140" y1="1363" x2="2433" y2="1363" class="grid"/><text x="128" y="1368" class="tick" text-anchor="end">16000</text>
+<line x1="140" y1="363" x2="2433" y2="363" class="grid"/><text x="128" y="368" class="tick" text-anchor="end">17000</text>
+<line x1="140" y1="140" x2="140" y2="7584" class="axis"/><line x1="140" y1="7584" x2="2433" y2="7584" class="axis"/>
+<text x="1286.5" y="7696" class="tick" text-anchor="middle">X coordinate</text><text x="28" y="3862" class="tick" text-anchor="middle" transform="rotate(-90 28 3862)">Y coordinate</text>
+<g><title>TWVW (12396, 15670), input line 1</title><circle cx="1599" cy="1693" r="19" class="point"/><text x="1623" y="1698" class="label">TWVW</text></g>
+<g><title>JQFWQB (12650, 10700), input line 2</title><circle cx="1853" cy="6663" r="19" class="point"/><text x="1877" y="6668" class="label">JQFWQB</text></g>
+<g><title>FMB (12369, 16581), input line 5</title><circle cx="1572" cy="782" r="19" class="point"/><text x="1596" y="787" class="label">FMB</text></g>
+<g><title>VBKMG (12418, 15755), input line 15</title><circle cx="1621" cy="1608" r="19" class="point"/><text x="1645" y="1613" class="label">VBKMG</text></g>
+<g><title>QQRWBP (13230, 15981), input line 19</title><circle cx="2433" cy="1382" r="19" class="point"/><text x="2457" y="1387" class="label">QQRWBP</text></g>
+<g><title>JKNR (12886, 16596), input line 29</title><circle cx="2089" cy="767" r="19" class="point"/><text x="2113" y="772" class="label">JKNR</text></g>
+<g><title>NRJQCW (12135, 15360), input line 31</title><circle cx="1338" cy="2003" r="19" class="point"/><text x="1362" y="2008" class="label">NRJQCW</text></g>
+<g><title>TCFW (12189, 15878), input line 33</title><circle cx="1392" cy="1485" r="19" class="point"/><text x="1416" y="1490" class="label">TCFW</text></g>
+<g><title>DRVFFJ (12028, 14910), input line 51</title><circle cx="1231" cy="2453" r="19" class="point"/><text x="1255" y="2458" class="label">DRVFFJ</text></g>
+<g><title>TQPRR (12011, 15722), input line 52</title><circle cx="1214" cy="1641" r="19" class="point"/><text x="1238" y="1646" class="label">TQPRR</text></g>
+<g><title>KPD (12682, 15709), input line 54</title><circle cx="1885" cy="1654" r="19" class="point"/><text x="1909" y="1659" class="label">KPD</text></g>
+<g><title>NVQ (12279, 10651), input line 56</title><circle cx="1482" cy="6712" r="19" class="point"/><text x="1506" y="6717" class="label">NVQ</text></g>
+<g><title>NHHMT (13157, 15979), input line 57</title><circle cx="2360" cy="1384" r="19" class="point"/><text x="2384" y="1389" class="label">NHHMT</text></g>
+<g><title>DSGNS (12377, 15648), input line 67</title><circle cx="1580" cy="1715" r="19" class="point"/><text x="1604" y="1720" class="label">DSGNS</text></g>
+<g><title>RMNPN (11987, 9779), input line 78</title><circle cx="1190" cy="7584" r="19" class="point"/><text x="1214" y="7589" class="label">RMNPN</text></g>
+<g><title>STRVGJ (12417, 10445), input line 92</title><circle cx="1620" cy="6918" r="19" class="point"/><text x="1644" y="6923" class="label">STRVGJ</text></g>
+<g><title>KC (12725, 11641), input line 104</title><circle cx="1928" cy="5722" r="19" class="point"/><text x="1952" y="5727" class="label">KC</text></g>
+<g><title>NGWG (13128, 15803), input line 105</title><circle cx="2331" cy="1560" r="19" class="point"/><text x="2355" y="1565" class="label">NGWG</text></g>
+<g><title>PBTSD (12495, 15891), input line 107</title><circle cx="1698" cy="1472" r="19" class="point"/><text x="1722" y="1477" class="label">PBTSD</text></g>
+<g><title>RQ (12532, 15510), input line 113</title><circle cx="1735" cy="1853" r="19" class="point"/><text x="1759" y="1858" class="label">RQ</text></g>
+<g><title>HFWKDS (12560, 14831), input line 118</title><circle cx="1763" cy="2532" r="19" class="point"/><text x="1787" y="2537" class="label">HFWKDS</text></g>
+<g><title>NCNSV (11930, 15074), input line 119</title><circle cx="1133" cy="2289" r="19" class="point"/><text x="1157" y="2294" class="label">NCNSV</text></g>
+<g><title>QFQC (12417, 16215), input line 136</title><circle cx="1620" cy="1148" r="19" class="point"/><text x="1644" y="1153" class="label">QFQC</text></g>
+<g><title>SFS (12223, 15300), input line 138</title><circle cx="1426" cy="2063" r="19" class="point"/><text x="1450" y="2068" class="label">SFS</text></g>
+<g><title>MVQ (12707, 16545), input line 155</title><circle cx="1910" cy="818" r="19" class="point"/><text x="1934" y="823" class="label">MVQ</text></g>
+<g><title>VGS (13220, 16159), input line 172</title><circle cx="2423" cy="1204" r="19" class="point"/><text x="2447" y="1209" class="label">VGS</text></g>
+<g><title>SMS (11940, 10867), input line 174</title><circle cx="1143" cy="6496" r="19" class="point"/><text x="1167" y="6501" class="label">SMS</text></g>
+<g><title>CB (11670, 11141), input line 186</title><circle cx="873" cy="6222" r="19" class="point"/><text x="897" y="6227" class="label">CB</text></g>
+<g><title>DM (12115, 15458), input line 226</title><circle cx="1318" cy="1905" r="19" class="point"/><text x="1342" y="1910" class="label">DM</text></g>
+<g><title>KPKRP (11942, 10665), input line 247</title><circle cx="1145" cy="6698" r="19" class="point"/><text x="1169" y="6703" class="label">KPKRP</text></g>
+<g><title>FJNQC (12738, 10594), input line 251</title><circle cx="1941" cy="6769" r="19" class="point"/><text x="1965" y="6774" class="label">FJNQC</text></g>
+<g><title>CNMCTF (11730, 15635), input line 260</title><circle cx="933" cy="1728" r="19" class="point"/><text x="957" y="1733" class="label">CNMCTF</text></g>
+<g><title>MDR (12426, 16581), input line 276</title><circle cx="1629" cy="782" r="19" class="point"/><text x="1653" y="787" class="label">MDR</text></g>
+<g><title>SDCGJD (12916, 15343), input line 279</title><circle cx="2119" cy="2020" r="19" class="point"/><text x="2143" y="2025" class="label">SDCGJD</text></g>
+<g><title>SWRK (11969, 15500), input line 280</title><circle cx="1172" cy="1863" r="19" class="point"/><text x="1196" y="1868" class="label">SWRK</text></g>
+<g><title>HNKR (12671, 16150), input line 288</title><circle cx="1874" cy="1213" r="19" class="point"/><text x="1898" y="1218" class="label">HNKR</text></g>
+<g><title>VMP (12847, 16067), input line 299</title><circle cx="2050" cy="1296" r="19" class="point"/><text x="2074" y="1301" class="label">VMP</text></g>
+<g><title>GVBHH (11740, 11101), input line 303</title><circle cx="943" cy="6262" r="19" class="point"/><text x="967" y="6267" class="label">GVBHH</text></g>
+<g><title>GDDNV (11740, 11773), input line 305</title><circle cx="943" cy="5590" r="19" class="point"/><text x="967" y="5595" class="label">GDDNV</text></g>
+<g><title>CVQS (12861, 15901), input line 308</title><circle cx="2064" cy="1462" r="19" class="point"/><text x="2088" y="1467" class="label">CVQS</text></g>
+<g><title>PTNK (12472, 16212), input line 312</title><circle cx="1675" cy="1151" r="19" class="point"/><text x="1699" y="1156" class="label">PTNK</text></g>
+<g><title>KP (10937, 11049), input line 328</title><circle cx="140" cy="6314" r="19" class="point"/><text x="164" y="6319" class="label">KP</text></g>
+<g><title>WHHJ (11692, 10160), input line 329</title><circle cx="895" cy="7203" r="19" class="point"/><text x="919" y="7208" class="label">WHHJ</text></g>
+<g><title>TJWQW (12132, 10534), input line 332</title><circle cx="1335" cy="6829" r="19" class="point"/><text x="1359" y="6834" class="label">TJWQW</text></g>
+<g><title>PW (12358, 10869), input line 336</title><circle cx="1561" cy="6494" r="19" class="point"/><text x="1585" y="6499" class="label">PW</text></g>
+<g><title>SW (12201, 11496), input line 340</title><circle cx="1404" cy="5867" r="19" class="point"/><text x="1428" y="5872" class="label">SW</text></g>
+<g><title>HDBT (12036, 11273), input line 343</title><circle cx="1239" cy="6090" r="19" class="point"/><text x="1263" y="6095" class="label">HDBT</text></g>
+<g><title>TQPP (11820, 16148), input line 349</title><circle cx="1023" cy="1215" r="19" class="point"/><text x="1047" y="1220" class="label">TQPP</text></g>
+<g><title>HGQGT (11717, 16572), input line 356</title><circle cx="920" cy="791" r="19" class="point"/><text x="944" y="796" class="label">HGQGT</text></g>
+<g><title>KBCVPK (11998, 15953), input line 357</title><circle cx="1201" cy="1410" r="19" class="point"/><text x="1225" y="1415" class="label">KBCVPK</text></g>
+<g><title>VF (11868, 10497), input line 360</title><circle cx="1071" cy="6866" r="19" class="point"/><text x="1095" y="6871" class="label">VF</text></g>
+<g><title>RK (12921, 16863), input line 361</title><circle cx="2124" cy="500" r="19" class="point"/><text x="2148" y="505" class="label">RK</text></g>
+<g><title>GGPRRP (11892, 11556), input line 364</title><circle cx="1095" cy="5807" r="19" class="point"/><text x="1119" y="5812" class="label">GGPRRP</text></g>
+<g><title>WMS (11940, 15945), input line 376</title><circle cx="1143" cy="1418" r="19" class="point"/><text x="1167" y="1423" class="label">WMS</text></g>
+<g><title>NDTCP (11872, 15623), input line 381</title><circle cx="1075" cy="1740" r="19" class="point"/><text x="1099" y="1745" class="label">NDTCP</text></g>
+<g><title>DRSHQM (11233, 16033), input line 388</title><circle cx="436" cy="1330" r="19" class="point"/><text x="460" y="1335" class="label">DRSHQM</text></g>
+<g><title>QWVPQ (11862, 10817), input line 406</title><circle cx="1065" cy="6546" r="19" class="point"/><text x="1089" y="6551" class="label">QWVPQ</text></g>
+<g><title>VKBKRG (11632, 15901), input line 410</title><circle cx="835" cy="1462" r="19" class="point"/><text x="859" y="1467" class="label">VKBKRG</text></g>
+<g><title>GRNK (12097, 10759), input line 415</title><circle cx="1300" cy="6604" r="19" class="point"/><text x="1324" y="6609" class="label">GRNK</text></g>
+<g><title>TJNPRD (13139, 16062), input line 421</title><circle cx="2342" cy="1301" r="19" class="point"/><text x="2366" y="1306" class="label">TJNPRD</text></g>
+<g><title>SSBJ (12194, 11605), input line 422</title><circle cx="1397" cy="5758" r="19" class="point"/><text x="1421" y="5763" class="label">SSBJ</text></g>
+<g><title>CGKNPB (12073, 15442), input line 423</title><circle cx="1276" cy="1921" r="19" class="point"/><text x="1300" y="1926" class="label">CGKNPB</text></g>
+<g><title>CKM (12829, 15861), input line 434</title><circle cx="2032" cy="1502" r="19" class="point"/><text x="2056" y="1507" class="label">CKM</text></g>
+<g><title>KJKCN (12126, 15775), input line 444</title><circle cx="1329" cy="1588" r="19" class="point"/><text x="1353" y="1593" class="label">KJKCN</text></g>
+<g><title>C (11449, 11003), input line 457</title><circle cx="652" cy="6360" r="19" class="point"/><text x="676" y="6365" class="label">C</text></g>
+<g><title>NFBCK (12702, 16191), input line 460</title><circle cx="1905" cy="1172" r="19" class="point"/><text x="1929" y="1177" class="label">NFBCK</text></g>
+<g><title>TRM (12371, 15551), input line 465</title><circle cx="1574" cy="1812" r="19" class="point"/><text x="1598" y="1817" class="label">TRM</text></g>
+<g><title>CRBV (11820, 10875), input line 467</title><circle cx="1023" cy="6488" r="19" class="point"/><text x="1047" y="6493" class="label">CRBV</text></g>
+<g><title>RBPWWW (13044, 15534), input line 470</title><circle cx="2247" cy="1829" r="19" class="point"/><text x="2271" y="1834" class="label">RBPWWW</text></g>
+<g><title>PHH (12880, 16302), input line 473</title><circle cx="2083" cy="1061" r="19" class="point"/><text x="2107" y="1066" class="label">PHH</text></g>
+<g><title>FJFMPV (12737, 15912), input line 475</title><circle cx="1940" cy="1451" r="19" class="point"/><text x="1964" y="1456" class="label">FJFMPV</text></g>
+<g><title>QGMNH (12466, 16638), input line 477</title><circle cx="1669" cy="725" r="19" class="point"/><text x="1693" y="730" class="label">QGMNH</text></g>
+<g><title>SDQHP (13230, 16226), input line 480</title><circle cx="2433" cy="1137" r="19" class="point"/><text x="2457" y="1142" class="label">SDQHP</text></g>
+<g><title>BQBPW (12106, 11453), input line 491</title><circle cx="1309" cy="5910" r="19" class="point"/><text x="1333" y="5915" class="label">BQBPW</text></g>
+<g><title>FMW (12942, 17223), input line 494</title><circle cx="2145" cy="140" r="19" class="point"/><text x="2169" y="145" class="label">FMW</text></g>
+<g><title>TJ (11912, 11279), input line 496</title><circle cx="1115" cy="6084" r="19" class="point"/><text x="1139" y="6089" class="label">TJ</text></g>
+<g><title>FFPGS (12298, 10384), input line 498</title><circle cx="1501" cy="6979" r="19" class="point"/><text x="1525" y="6984" class="label">FFPGS</text></g>
+<g><title>SMDQN (12496, 15538), input line 501</title><circle cx="1699" cy="1825" r="19" class="point"/><text x="1723" y="1830" class="label">SMDQN</text></g>
+<g><title>QG (12924, 16753), input line 502</title><circle cx="2127" cy="610" r="19" class="point"/><text x="2151" y="615" class="label">QG</text></g>
+<g><title>PN (12593, 15822), input line 503</title><circle cx="1796" cy="1541" r="19" class="point"/><text x="1820" y="1546" class="label">PN</text></g>
+<g><title>VTKB (13164, 15850), input line 509</title><circle cx="2367" cy="1513" r="19" class="point"/><text x="2391" y="1518" class="label">VTKB</text></g>
+<g><title>KTDF (12550, 15114), input line 516</title><circle cx="1753" cy="2249" r="19" class="point"/><text x="1777" y="2254" class="label">KTDF</text></g>
+<g><title>QFN (12220, 15455), input line 519</title><circle cx="1423" cy="1908" r="19" class="point"/><text x="1447" y="1913" class="label">QFN</text></g>
+<g><title>BFMJ (11794, 16499), input line 525</title><circle cx="997" cy="864" r="19" class="point"/><text x="1021" y="869" class="label">BFMJ</text></g>
+<g><title>BPT (12300, 11425), input line 527</title><circle cx="1503" cy="5938" r="19" class="point"/><text x="1527" y="5943" class="label">BPT</text></g>
+<g><title>GKQTP (12333, 9973), input line 529</title><circle cx="1536" cy="7390" r="19" class="point"/><text x="1560" y="7395" class="label">GKQTP</text></g>
+<g><title>BSMJG (12576, 16481), input line 547</title><circle cx="1779" cy="882" r="19" class="point"/><text x="1803" y="887" class="label">BSMJG</text></g>
+<g><title>GFWRDV (12106, 10861), input line 555</title><circle cx="1309" cy="6502" r="19" class="point"/><text x="1333" y="6507" class="label">GFWRDV</text></g>
+<g><title>KMQMG (12010, 11377), input line 563</title><circle cx="1213" cy="5986" r="19" class="point"/><text x="1237" y="5991" class="label">KMQMG</text></g>
+<g><title>FT (11165, 15585), input line 569</title><circle cx="368" cy="1778" r="19" class="point"/><text x="392" y="1783" class="label">FT</text></g>
+<g><title>NCR (13176, 15942), input line 571</title><circle cx="2379" cy="1421" r="19" class="point"/><text x="2403" y="1426" class="label">NCR</text></g>
+<g><title>RCDQT (11370, 10939), input line 575</title><circle cx="573" cy="6424" r="19" class="point"/><text x="597" y="6429" class="label">RCDQT</text></g>
+<g><title>VFHN (10948, 15566), input line 583</title><circle cx="151" cy="1797" r="19" class="point"/><text x="175" y="1802" class="label">VFHN</text></g>
+<g><title>QPBRPG (11956, 10861), input line 592</title><circle cx="1159" cy="6502" r="19" class="point"/><text x="1183" y="6507" class="label">QPBRPG</text></g>
+<g><title>GNBB (12431, 10980), input line 621</title><circle cx="1634" cy="6383" r="19" class="point"/><text x="1658" y="6388" class="label">GNBB</text></g>
+<g><title>NNJFHV (12427, 14804), input line 624</title><circle cx="1630" cy="2559" r="19" class="point"/><text x="1654" y="2564" class="label">NNJFHV</text></g>
+<g><title>RDJF (12128, 16183), input line 633</title><circle cx="1331" cy="1180" r="19" class="point"/><text x="1355" y="1185" class="label">RDJF</text></g>
+<g><title>PTGJPQ (11886, 10819), input line 635</title><circle cx="1089" cy="6544" r="19" class="point"/><text x="1113" y="6549" class="label">PTGJPQ</text></g>
+<g><title>RP (11879, 16426), input line 636</title><circle cx="1082" cy="937" r="19" class="point"/><text x="1106" y="942" class="label">RP</text></g>
+<g><title>PVF (12967, 15904), input line 640</title><circle cx="2170" cy="1459" r="19" class="point"/><text x="2194" y="1464" class="label">PVF</text></g>
+<g><title>MF (11645, 11021), input line 650</title><circle cx="848" cy="6342" r="19" class="point"/><text x="872" y="6347" class="label">MF</text></g>
+<g><title>VMMR (11811, 10834), input line 652</title><circle cx="1014" cy="6529" r="19" class="point"/><text x="1038" y="6534" class="label">VMMR</text></g>
+<g><title>MVH (11966, 11543), input line 661</title><circle cx="1169" cy="5820" r="19" class="point"/><text x="1193" y="5825" class="label">MVH</text></g>
+<g><title>MWBQB (12296, 15686), input line 662</title><circle cx="1499" cy="1677" r="19" class="point"/><text x="1523" y="1682" class="label">MWBQB</text></g>
+<g><title>GD (12097, 11211), input line 666</title><circle cx="1300" cy="6152" r="19" class="point"/><text x="1324" y="6157" class="label">GD</text></g>
+<g><title>NWGSN (12468, 15942), input line 676</title><circle cx="1671" cy="1421" r="19" class="point"/><text x="1695" y="1426" class="label">NWGSN</text></g>
+<g><title>B (11422, 11625), input line 677</title><circle cx="625" cy="5738" r="19" class="point"/><text x="649" y="5743" class="label">B</text></g>
+<g><title>HKMKPC (13222, 15931), input line 679</title><circle cx="2425" cy="1432" r="19" class="point"/><text x="2449" y="1437" class="label">HKMKPC</text></g>
+<g><title>GNS (11867, 15504), input line 688</title><circle cx="1070" cy="1859" r="19" class="point"/><text x="1094" y="1864" class="label">GNS</text></g>
+<g><title>SQH (11653, 10592), input line 702</title><circle cx="856" cy="6771" r="19" class="point"/><text x="880" y="6776" class="label">SQH</text></g>
+<g><title>RKRHCH (11735, 15959), input line 710</title><circle cx="938" cy="1404" r="19" class="point"/><text x="962" y="1409" class="label">RKRHCH</text></g>
+<g><title>DTHRG (12496, 10995), input line 717</title><circle cx="1699" cy="6368" r="19" class="point"/><text x="1723" y="6373" class="label">DTHRG</text></g>
+<g><title>PRHBB (11855, 10627), input line 726</title><circle cx="1058" cy="6736" r="19" class="point"/><text x="1082" y="6741" class="label">PRHBB</text></g>
+<g><title>NHCS (12313, 11449), input line 732</title><circle cx="1516" cy="5914" r="19" class="point"/><text x="1540" y="5919" class="label">NHCS</text></g>
+<g><title>MTFQJ (11534, 16520), input line 733</title><circle cx="737" cy="843" r="19" class="point"/><text x="761" y="848" class="label">MTFQJ</text></g>
+<g><title>VDVWS (12716, 15326), input line 737</title><circle cx="1919" cy="2037" r="19" class="point"/><text x="1943" y="2042" class="label">VDVWS</text></g>
+<g><title>KDGKF (12200, 10567), input line 739</title><circle cx="1403" cy="6796" r="19" class="point"/><text x="1427" y="6801" class="label">KDGKF</text></g>
+<g><title>BWMQ (12022, 15979), input line 740</title><circle cx="1225" cy="1384" r="19" class="point"/><text x="1249" y="1389" class="label">BWMQ</text></g>
+<g><title>PKNT (12624, 11186), input line 741</title><circle cx="1827" cy="6177" r="19" class="point"/><text x="1851" y="6182" class="label">PKNT</text></g>
+<g><title>Q (11201, 10857), input line 746</title><circle cx="404" cy="6506" r="19" class="point"/><text x="428" y="6511" class="label">Q</text></g>
+<g><title>NFD (12068, 10929), input line 751</title><circle cx="1271" cy="6434" r="19" class="point"/><text x="1295" y="6439" class="label">NFD</text></g>
+<g><title>KHPDQH (11576, 16706), input line 757</title><circle cx="779" cy="657" r="19" class="point"/><text x="803" y="662" class="label">KHPDQH</text></g>
+<g><title>NQHJJR (12274, 15186), input line 767</title><circle cx="1477" cy="2177" r="19" class="point"/><text x="1501" y="2182" class="label">NQHJJR</text></g>
+<g><title>W (11933, 10754), input line 771</title><circle cx="1136" cy="6609" r="19" class="point"/><text x="1160" y="6614" class="label">W</text></g>
+<g><title>FJ (11549, 15523), input line 776</title><circle cx="752" cy="1840" r="19" class="point"/><text x="776" y="1845" class="label">FJ</text></g>
+<g><title>KMPT (12087, 10426), input line 777</title><circle cx="1290" cy="6937" r="19" class="point"/><text x="1314" y="6942" class="label">KMPT</text></g>
+<g><title>BTCS (12658, 16050), input line 779</title><circle cx="1861" cy="1313" r="19" class="point"/><text x="1885" y="1318" class="label">BTCS</text></g>
+<g><title>TH (12596, 15982), input line 789</title><circle cx="1799" cy="1381" r="19" class="point"/><text x="1823" y="1386" class="label">TH</text></g>
+</svg>
